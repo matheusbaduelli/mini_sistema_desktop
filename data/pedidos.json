@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1f6613fb-fd02-4b97-a58c-8d5b0c2f54ca",
+    "cliente": {
+      "id": "c8effb09-6616-4b1f-ac3f-c6afb4c94ddc",
+      "nome": "mat",
+      "cpf_cnpj": "48250954882",
+      "cep": "08525345",
+      "logradouro": "Rua Juscelino Kubitschek",
+      "numero": "21",
+      "bairro": "Vila Jamil",
+      "cidade": "Ferraz de Vasconcelos",
+      "uf": "SP",
+      "email": "matheus1@gmail.com",
+      "telefone": "11983536905"
+    },
+    "items": [
+      {
+        "sku": "1002",
+        "produto": "Cabo USB-C 2m",
+        "qtd": 10,
+        "preco": 34.9,
+        "subtotal": 349.0
+      }
+    ],
+    "total": 349.0
+  }
+]

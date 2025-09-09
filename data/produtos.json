@@ -1,0 +1,352 @@
+[
+  {
+    "sku": "1001",
+    "produto": "Cabo USB-C 1m",
+    "preco_unit": 29.9,
+    "unidade": "un",
+    "estoque": 120
+  },
+  {
+    "sku": "1002",
+    "produto": "Cabo USB-C 2m",
+    "preco_unit": 34.9,
+    "unidade": "un",
+    "estoque": 110
+  },
+  {
+    "sku": "1003",
+    "produto": "Cabo Lightning 1m",
+    "preco_unit": 89.9,
+    "unidade": "un",
+    "estoque": 60
+  },
+  {
+    "sku": "1004",
+    "produto": "Cabo HDMI 2.0 1.5m",
+    "preco_unit": 24.9,
+    "unidade": "un",
+    "estoque": 140
+  },
+  {
+    "sku": "1005",
+    "produto": "Cabo HDMI 2.1 3m",
+    "preco_unit": 59.9,
+    "unidade": "un",
+    "estoque": 90
+  },
+  {
+    "sku": "1006",
+    "produto": "Adaptador USB-C → USB-A",
+    "preco_unit": 19.9,
+    "unidade": "un",
+    "estoque": 200
+  },
+  {
+    "sku": "1007",
+    "produto": "Adaptador HDMI → VGA",
+    "preco_unit": 54.0,
+    "unidade": "un",
+    "estoque": 40
+  },
+  {
+    "sku": "1008",
+    "produto": "Adaptador USB-C → RJ45",
+    "preco_unit": 79.9,
+    "unidade": "un",
+    "estoque": 50
+  },
+  {
+    "sku": "1009",
+    "produto": "Hub USB 3.0 4 portas",
+    "preco_unit": 69.0,
+    "unidade": "un",
+    "estoque": 80
+  },
+  {
+    "sku": "1010",
+    "produto": "Hub USB-C 6 em 1",
+    "preco_unit": 189.0,
+    "unidade": "un",
+    "estoque": 35
+  },
+  {
+    "sku": "1011",
+    "produto": "Mouse Óptico",
+    "preco_unit": 39.5,
+    "unidade": "un",
+    "estoque": 75
+  },
+  {
+    "sku": "1012",
+    "produto": "Mouse Sem Fio",
+    "preco_unit": 69.9,
+    "unidade": "un",
+    "estoque": 60
+  },
+  {
+    "sku": "1013",
+    "produto": "Teclado USB ABNT2",
+    "preco_unit": 89.0,
+    "unidade": "un",
+    "estoque": 45
+  },
+  {
+    "sku": "1014",
+    "produto": "Teclado Sem Fio",
+    "preco_unit": 149.0,
+    "unidade": "un",
+    "estoque": 30
+  },
+  {
+    "sku": "1015",
+    "produto": "Mouse Pad Gamer",
+    "preco_unit": 29.0,
+    "unidade": "un",
+    "estoque": 120
+  },
+  {
+    "sku": "1016",
+    "produto": "Headset USB",
+    "preco_unit": 179.0,
+    "unidade": "un",
+    "estoque": 25
+  },
+  {
+    "sku": "1017",
+    "produto": "Fone Intra Bluetooth",
+    "preco_unit": 159.0,
+    "unidade": "un",
+    "estoque": 40
+  },
+  {
+    "sku": "1018",
+    "produto": "Webcam Full HD",
+    "preco_unit": 229.0,
+    "unidade": "un",
+    "estoque": 20
+  },
+  {
+    "sku": "1019",
+    "produto": "Suporte Notebook Ajustável",
+    "preco_unit": 99.0,
+    "unidade": "un",
+    "estoque": 55
+  },
+  {
+    "sku": "1020",
+    "produto": "Base Cooler Notebook",
+    "preco_unit": 89.0,
+    "unidade": "un",
+    "estoque": 50
+  },
+  {
+    "sku": "1021",
+    "produto": "Pen Drive 32GB",
+    "preco_unit": 39.9,
+    "unidade": "un",
+    "estoque": 150
+  },
+  {
+    "sku": "1022",
+    "produto": "Pen Drive 64GB",
+    "preco_unit": 59.9,
+    "unidade": "un",
+    "estoque": 130
+  },
+  {
+    "sku": "1023",
+    "produto": "Pen Drive 128GB",
+    "preco_unit": 99.9,
+    "unidade": "un",
+    "estoque": 100
+  },
+  {
+    "sku": "1024",
+    "produto": "SSD SATA 240GB",
+    "preco_unit": 179.0,
+    "unidade": "un",
+    "estoque": 40
+  },
+  {
+    "sku": "1025",
+    "produto": "SSD SATA 480GB",
+    "preco_unit": 279.0,
+    "unidade": "un",
+    "estoque": 30
+  },
+  {
+    "sku": "1026",
+    "produto": "SSD NVMe 500GB",
+    "preco_unit": 369.0,
+    "unidade": "un",
+    "estoque": 25
+  },
+  {
+    "sku": "1027",
+    "produto": "SSD NVMe 1TB",
+    "preco_unit": 599.0,
+    "unidade": "un",
+    "estoque": 20
+  },
+  {
+    "sku": "1028",
+    "produto": "HD Externo 1TB",
+    "preco_unit": 349.0,
+    "unidade": "un",
+    "estoque": 18
+  },
+  {
+    "sku": "1029",
+    "produto": "HD Externo 2TB",
+    "preco_unit": 499.0,
+    "unidade": "un",
+    "estoque": 15
+  },
+  {
+    "sku": "1030",
+    "produto": "Cartão microSD 64GB",
+    "preco_unit": 79.9,
+    "unidade": "un",
+    "estoque": 80
+  },
+  {
+    "sku": "1031",
+    "produto": "Cartão microSD 128GB",
+    "preco_unit": 129.9,
+    "unidade": "un",
+    "estoque": 70
+  },
+  {
+    "sku": "1032",
+    "produto": "Leitor de Cartões USB",
+    "preco_unit": 25.0,
+    "unidade": "un",
+    "estoque": 120
+  },
+  {
+    "sku": "1033",
+    "produto": "Cabo de Rede Cat6 2m",
+    "preco_unit": 19.9,
+    "unidade": "un",
+    "estoque": 200
+  },
+  {
+    "sku": "1034",
+    "produto": "Roteador Wi‑Fi AC1200",
+    "preco_unit": 229.0,
+    "unidade": "un",
+    "estoque": 22
+  },
+  {
+    "sku": "1035",
+    "produto": "Repetidor Wi‑Fi",
+    "preco_unit": 119.0,
+    "unidade": "un",
+    "estoque": 40
+  },
+  {
+    "sku": "1036",
+    "produto": "Filtro de Linha 6 Tomadas",
+    "preco_unit": 59.9,
+    "unidade": "un",
+    "estoque": 90
+  },
+  {
+    "sku": "1037",
+    "produto": "Tomada Inteligente Wi‑Fi",
+    "preco_unit": 129.0,
+    "unidade": "un",
+    "estoque": 35
+  },
+  {
+    "sku": "1038",
+    "produto": "Carregador USB 2 portas",
+    "preco_unit": 49.9,
+    "unidade": "un",
+    "estoque": 110
+  },
+  {
+    "sku": "1039",
+    "produto": "Carregador USB‑C PD 65W",
+    "preco_unit": 249.0,
+    "unidade": "un",
+    "estoque": 25
+  },
+  {
+    "sku": "1040",
+    "produto": "Power Bank 10.000mAh",
+    "preco_unit": 159.0,
+    "unidade": "un",
+    "estoque": 40
+  },
+  {
+    "sku": "1041",
+    "produto": "Power Bank 20.000mAh",
+    "preco_unit": 249.0,
+    "unidade": "un",
+    "estoque": 30
+  },
+  {
+    "sku": "1042",
+    "produto": "Suporte Celular para Carro",
+    "preco_unit": 39.9,
+    "unidade": "un",
+    "estoque": 100
+  },
+  {
+    "sku": "1043",
+    "produto": "Cabo Áudio P2 1.5m",
+    "preco_unit": 14.9,
+    "unidade": "un",
+    "estoque": 200
+  },
+  {
+    "sku": "1044",
+    "produto": "Caixa de Som Bluetooth",
+    "preco_unit": 229.0,
+    "unidade": "un",
+    "estoque": 28
+  },
+  {
+    "sku": "1045",
+    "produto": "Microfone Condensador USB",
+    "preco_unit": 299.0,
+    "unidade": "un",
+    "estoque": 18
+  },
+  {
+    "sku": "1046",
+    "produto": "Switch Gigabit 8 portas",
+    "preco_unit": 279.0,
+    "unidade": "un",
+    "estoque": 15
+  },
+  {
+    "sku": "1047",
+    "produto": "Impressora Térmica 58mm",
+    "preco_unit": 399.0,
+    "unidade": "un",
+    "estoque": 12
+  },
+  {
+    "sku": "1048",
+    "produto": "Etiquetas Adesivas 40x30mm",
+    "preco_unit": 29.9,
+    "unidade": "un",
+    "estoque": 60
+  },
+  {
+    "sku": "1049",
+    "produto": "Trena a Laser 40m",
+    "preco_unit": 349.0,
+    "unidade": "un",
+    "estoque": 10
+  },
+  {
+    "sku": "1050",
+    "produto": "Multímetro Digital",
+    "preco_unit": 129.0,
+    "unidade": "un",
+    "estoque": 20
+  }
+]

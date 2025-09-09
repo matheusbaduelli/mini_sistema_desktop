@@ -1,0 +1,28 @@
+[
+  {
+    "id": "f2e61e26-90f6-4a8e-b559-ad1f3935a1fc",
+    "nome": "feniz",
+    "cpf_cnpj": "48250954882",
+    "cep": "08525345",
+    "logradouro": "Rua juscelino kubistcheck",
+    "numero": "21",
+    "bairro": "vila jamil",
+    "cidade": "Ferraz de vasconcelos",
+    "uf": "São paulo",
+    "email": "matheus@gmail.com",
+    "telefone": "11983536905"
+  },
+  {
+    "id": "c8effb09-6616-4b1f-ac3f-c6afb4c94ddc",
+    "nome": "mat",
+    "cpf_cnpj": "48250954882",
+    "cep": "08525345",
+    "logradouro": "Rua Juscelino Kubitschek",
+    "numero": "21",
+    "bairro": "Vila Jamil",
+    "cidade": "Ferraz de Vasconcelos",
+    "uf": "SP",
+    "email": "matheus1@gmail.com",
+    "telefone": "11983536905"
+  }
+]
